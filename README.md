@@ -103,9 +103,4 @@ The dashboard helps explore:
 
 Shelma M
 
-- GitHub: https://github.com/shelmam955-prog
-- LinkedIn: Add your LinkedIn profile URL here
 
----
-
-⭐ If you find this project useful, feel free to explore the repository!
