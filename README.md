@@ -3,6 +3,10 @@
 This project focuses on cleaning, transforming, and analysing retail store sales data to identify meaningful business insights and understand sales performance.
 The project uses Microsoft Excel for data cleaning and pre-processing and Microsoft Power BI for data modelling, visualization, and interactive dashboard development. The main objective is to transform raw, uncleaned retail sales data into a structured dataset and an interactive dashboard that helps understand sales trends, customer behaviour, product performance, and payment preferences.
 
+🎯 Problem Definition
+
+Raw retail sales data often contains missing values, duplicates, and inconsistencies, making accurate analysis difficult. This project aims to clean and organize the dataset using Microsoft Excel and develop an interactive Power BI dashboard to analyse sales trends, customer behaviour, product performance, and payment preferences for better business insights.
+
 🎯 Project Objectives
 
 - Clean and pre-process raw retail sales data.
